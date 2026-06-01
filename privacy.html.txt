@@ -1,0 +1,30 @@
+1. Who We Are
+World Cup 2026 Predictor ("we", "our", "app") provides match schedule viewing, prediction features, reminders, rankings, and profile statistics.
+
+2. Data We Collect
+App usage data: predictions, reminder settings, favorite team selections, leaderboard interactions.
+Technical data: app version, device model, OS version, crash/error diagnostics (if available).
+Identifiers: anonymous in-app user ID used for app functionality.
+We do not collect payment card data in this app.
+
+3. How We Use Data
+Provide core features (schedule, prediction, reminders, rankings).
+Keep your app state synced and stable.
+Improve reliability and prevent abuse.
+4. Data Sharing
+We do not sell your personal data. We may share limited technical data with infrastructure/service providers only as needed to operate the app and comply with legal obligations.
+
+5. Data Retention and Security
+Data is retained only as long as necessary for service operation. Production network traffic is transmitted over HTTPS.
+
+6. Your Rights
+You may request access, correction, or deletion of your data by contacting us.
+
+7. Children
+This app is intended for users aged 13 and above.
+
+8. Policy Updates
+We may update this policy from time to time. Material changes will be announced in-app or on this page.
+
+9. Contact
+Data/privacy contact email:hbysxw@gmail.com
